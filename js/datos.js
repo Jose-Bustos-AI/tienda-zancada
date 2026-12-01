@@ -93,7 +93,7 @@ export const PRODUCTOS = [
     antes: null,
     nuevo: false,
     imagen: 'img/asfalto.webp',
-    modelo: 'modelos/asfalto.glb',
+    modelo: 'modelos/asfalto-v2.glb',
     fondo: '#dcdee3',
     colores: [{ id: 'negro', nombre: 'Negro', muestra: '#1d1d1f' }],
     tallas: tallas(['36', '37', '38']),
